@@ -1,0 +1,6 @@
+{
+  "name": "MR Breakdown Monitor",
+  "description": "Aplikasi input dan monitoring Material Request (MR) breakdown schedule & unschedule terintegrasi langsung dengan Google Spreadsheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
